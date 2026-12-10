@@ -1,0 +1,29 @@
+{
+ "notice": "sample_data/test_case_shubh/notice_asmt10_shubh.pdf",
+ "scan": "sample_data/test_case_shubh/notice_asmt10_shubh_scan.jpg",
+ "returns_summary": "sample_data/test_case_shubh/returns_summary.csv",
+ "purchase_register": "sample_data/test_case_shubh/purchase_register.csv",
+ "gstr2b": "sample_data/test_case_shubh/gstr2b_invoices.csv",
+ "expect": {
+  "notice_type": "ASMT-10",
+  "gstin": "27ABCFS4821K1ZP",
+  "tax_period_from": "2023-04-01",
+  "tax_period_to": "2024-03-31",
+  "reply_due_date": "2026-11-11",
+  "allegations": 4,
+  "allegation_amounts": [
+   49000,
+   38400,
+   21600
+  ],
+  "accepted_total_approx": 40600,
+  "contested_total_approx": 68400,
+  "tolerance": 0.25,
+  "draft_must_contain": [
+   "ASMT-11",
+   "DRC-03",
+   "Annexure",
+   "Prayer"
+  ]
+ }
+}

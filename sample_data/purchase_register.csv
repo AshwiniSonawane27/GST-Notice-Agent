@@ -1,0 +1,6 @@
+supplier_gstin,supplier_name,invoice_no,invoice_date,igst,cgst,sgst,itc_claimed_date,supplier_status
+27AAACR5055K1Z7,Ravi Steel Traders,RST/0451,05-05-2023,0,9000,9000,20-06-2023,Active
+27AABCS1429B1ZB,Shree Packaging,SP-1102,12-05-2023,0,4500,4500,20-06-2023,Active
+24AAGCM4521L1ZQ,Metro Logistics,ML/23/889,18-05-2023,6400,0,0,20-06-2023,Cancelled
+27AADFK7788P1Z2,Kumar Electricals,KE0078,22-05-2023,0,2500,2500,20-06-2023,Active
+29AAKFP3321R1ZX,Prime Components,PC-555,30-03-2022,12000,0,0,15-12-2023,Active

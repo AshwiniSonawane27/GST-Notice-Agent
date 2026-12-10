@@ -1,0 +1,24 @@
+streamlit>=1.36
+anthropic>=0.40
+chromadb>=0.5
+sentence-transformers>=3.0
+pymupdf>=1.24
+pandas>=2.0
+openpyxl>=3.1
+python-docx>=1.1
+python-dotenv>=1.0
+requests>=2.31
+Pillow>=10.0
+# Agent workflow with checkpoints (graph.py runs without it, using a simple loop)
+langgraph>=0.2
+# OCR for scanned notices and photos (pure pip, no extra program needed)
+rapidocr_onnxruntime>=1.3; python_version < "3.13"
+# Python 3.13 and newer: the same OCR engine under its new package name
+rapidocr>=3.0; python_version >= "3.13"
+onnxruntime>=1.20; python_version >= "3.13"
+# MCP server (mcp_server.py) - optional
+mcp>=1.2
+# Resource numbers in benchmark.py (CPU/RAM) - optional
+psutil>=5.9
+# Optional alternative OCR (needs the Tesseract program installed separately)
+pytesseract>=0.3.10

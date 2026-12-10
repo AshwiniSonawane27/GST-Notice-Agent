@@ -1,0 +1,29 @@
+{
+ "notice": "sample_data/test_case_sai_agro/notice_drc01a_sai_agro.pdf",
+ "scan": "sample_data/test_case_sai_agro/notice_drc01a_sai_agro_scan.jpg",
+ "returns_summary": "sample_data/test_case_sai_agro/returns_summary.csv",
+ "purchase_register": "sample_data/test_case_sai_agro/purchase_register.csv",
+ "gstr2b": "sample_data/test_case_sai_agro/gstr2b_invoices.csv",
+ "expect": {
+  "notice_type": "DRC-01A",
+  "gstin": "27AAKCS7788M1Z4",
+  "tax_period_from": "2024-04-01",
+  "tax_period_to": "2025-03-31",
+  "reply_due_date": "2026-11-19",
+  "allegations": 4,
+  "allegation_amounts": [
+   224000,
+   54000,
+   38250
+  ],
+  "accepted_total_approx": 262250,
+  "contested_total_approx": 54000,
+  "tolerance": 0.25,
+  "draft_must_contain": [
+   "DRC-01A",
+   "DRC-03",
+   "Annexure",
+   "Prayer"
+  ]
+ }
+}
